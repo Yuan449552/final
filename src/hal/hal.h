@@ -6,7 +6,7 @@
 #ifndef LV_VSCODE_HAL_H
 #define LV_VSCODE_HAL_H
 
-#include "lvgl/lvgl.h"
+#include "../../lvgl/lvgl.h"
 #ifdef __cplusplus
 extern "C" {
 #endif
